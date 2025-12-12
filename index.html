@@ -1,24 +1,56 @@
 <!DOCTYPE html>
 <html lang="en">
+    
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Todo List - Rahmadila</title>
-    
-    <!-- CSS External File -->
+    <title>Todo List-Checking</title>
+    <!-- hubungin ke file style.css -->
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <!-- header content -->
-    <header></header>
-
-    <!-- main content -->
-    <main></main>
     
-   <!-- footer content --> 
-    <footer></footer>
 
-    Javascript External File
-    <script src="js/script.js"></script>
+<!-- ini untuk tempat kodingan todolistnya -->
+<main class="container">
+<header class="card-header">
+    <h2>Todo List</h2>
+</header>
+
+<!-- form input text+date+add -->
+<form id="todoform" class="input-group" onsubmit="return false">
+    <input type="text" id="todo-input" placeholder="Ketik rencanamu Bung...." aria-label="Ketik rencanamu Bung"> 
+<!-- aria-label itu untuk ramah disabilitas, jadi bisa dibaca suara -->
+    <input type="date" id="date-input" aria-label="Due date">
+    <button id="add-btn" type="button" title="Add task">+</button>
+</form>
+<!-- controls -->
+<div class="controls">
+    <button id="filter-btn" type="button">Filter</button>
+    <button id="delete-all-btn" type="button">Delete All</button>
+</div>
+
+<!-- Task table -->
+<section class="card">
+<table class="task-table" aria-live="polite">
+<thead>
+    <tr>
+        <th>Task</th>
+        <th>Due Date</th>
+        <th>Status</th>
+    </tr>
+</thead>
+<tbody id="tasklist">
+     <tr class="empty-row"><td colspan="4">No tasks Found</td></tr>
+</tbody>    
+</table>
+</section>
+</main>
+
+
+
+<!-- hubungin ke file script.js -->
+<script src="js/script.js"></script>
+
 </body>
 </html>

@@ -1,0 +1,120 @@
+/* style.css-bagian 1:global dan layoutnya */
+:root {
+    --bg:#0d1321;
+  --card: #1d2433;
+  --muted: #9aa0af;
+  --accent: #749e2c;
+  --danger: #ff4a4a;
+}
+
+* { box-sizing: border-box; }
+html,body { height: 100%; margin:0; padding:0; }
+
+body {
+  font-family: Inter, Roboto, Arial, sans-serif;
+  background: var(--bg);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* container (card utama) */
+.container{
+  width: 480px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.05));
+  border-radius: 10px;
+  padding: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+.card-header h2 {
+  text-align: center;
+  margin: 6px 0 14px 0;
+  font-weight: 600;
+}
+/* style.css - bagian 2: input group, tombol, controls */
+.input-group {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.input-group input[type="text"],
+.input-group input[type="date"] {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: rgba(172, 194, 44, 0.363);
+  color: #fff;
+  flex: 1;
+}
+
+#add-btn{
+  background: var(--accent);
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+  color: #fff;
+}
+
+/* controls */
+.controls {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.controls button {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: rgba(255,255,255,0.03);
+  color: #fff;
+}
+
+.controls .danger {
+  background: var(--danger);
+}
+
+/* table */
+.card {
+  background: #0f1622;
+  border-radius: 8px;
+  padding: 6px;
+}
+
+.task-table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #e6e9ef;
+}
+
+.task-table thead {
+  background: rgba(255,255,255,0.03);
+}
+
+.task-table th, .task-table td {
+  padding: 10px;
+  text-align: left;
+  font-size: 13px;
+}
+
+.empty {
+  text-align: center;
+  color: var(--muted);
+  padding: 18px;
+}
+.action-btn {
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 12px;
+  margin-right: 6px;
+}
+.complete-btn { background: #2fa36b; color: #fff; }
+.delete-btn { background: var(--danger); color: #fff; }
